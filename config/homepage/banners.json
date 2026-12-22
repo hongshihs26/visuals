@@ -41,6 +41,20 @@
       "start_date": "2026-11-30",
       "title": "116精進禪修營",
       "updated_at": "2026-11-29T18:34:31.662583800+00:00"
+    },
+    {
+      "enabled": true,
+      "end_date": "2027-1-9",
+      "id": "hs-banner-2026-12-01-9f381989",
+      "image_alt": "歲末感恩祈福聯誼會",
+      "image_url": "https://cdn.jsdelivr.net/gh/hongshihs26/visuals@main/banner/2026/banner-2026-12-01-9f381989.webp",
+      "link_url": "https://donation-app.jkos.com/religion/charity-project/detail?id=10768&source=share",
+      "order": 1,
+      "show_button": false,
+      "show_text": false,
+      "start_date": "2026-12-01",
+      "title": "歲末感恩祈福聯誼會",
+      "updated_at": "2026-12-22T06:27:56.119459200+00:00"
     }
   ],
   "schema_version": "hongshi-visuals-homepage-banners-v1",
