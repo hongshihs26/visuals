@@ -1,5 +1,7 @@
 {
-  "items": {},
+  "items": {
+    "archive/bimonthly/204/204.pdf": "1P3ssz2m7Y0dvZmsTaWmxG8GTrpVU8V3m"
+  },
   "schema_version": "hongshi-publication-pdfs-v1",
   "type": "publication-pdfs"
 }
