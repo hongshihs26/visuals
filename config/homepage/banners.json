@@ -43,7 +43,7 @@
       "updated_at": "2026-11-29T18:34:31.662583800+00:00"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "end_date": "2027-01-09",
       "id": "hs-banner-2026-12-01-9f381989",
       "image_alt": "歲末感恩祈福聯誼會",
@@ -54,7 +54,7 @@
       "show_text": false,
       "start_date": "2026-12-01",
       "title": "歲末感恩祈福聯誼會",
-      "updated_at": "2026-12-24T17:19:19.675137100+00:00"
+      "updated_at": "2026-12-24T17:19:33.080698100+00:00"
     }
   ],
   "schema_version": "hongshi-visuals-homepage-banners-v1",
